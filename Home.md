@@ -10,6 +10,10 @@ GitHub Help
 
 * https://help.github.com/articles/be-social/
 
+* https://help.github.com/articles/syncing-a-fork/
+
+* https://help.github.com/articles/pushing-to-a-remote/
+
 
 Explore GitHub
 
