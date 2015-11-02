@@ -16,6 +16,7 @@ GitHub Help
 
 * https://help.github.com/articles/creating-and-deleting-branches-within-your-repository/
 
+* https://help.github.com/articles/github-flow-in-the-browser/
 
 
 Explore GitHub
